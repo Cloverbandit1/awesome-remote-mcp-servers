@@ -1769,6 +1769,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [A2ABulk Wholesale](https://a2abulk.com) `https://a2abulk.com/mcp`
   [![A2ABulk Wholesale MCP connector](https://glama.ai/mcp/connectors/io.github.worluxsports-stack/a2abulk-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.worluxsports-stack/a2abulk-mcp)
   🔓 - Search 80+ factory master-carton wholesale lots, compare 4PX DDP freight, lock 72h quotes and issue Proforma Invoices.
+- [Agent Print Desk](https://agentprintdesk.com) `https://agentprintdesk.com/mcp`
+  [![Agent Print Desk MCP connector](https://glama.ai/mcp/connectors/com.agentprintdesk/agent-print-desk/badges/score.svg)](https://glama.ai/mcp/connectors/com.agentprintdesk/agent-print-desk)
+  🔑 - Let AI agents quote, check printability and order real 3D prints made by verified US print shops.
 - [AgentXray](https://agentxray.ai) `https://agentxray.ai/api/mcp`
   [![AgentXray MCP connector](https://glama.ai/mcp/connectors/ai.agentxray/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/ai.agentxray/mcp)
   🔐 - Amazon Seller Central and Ads: profit from your own settlement reports, ads judged on net profit, drafts you approve.
